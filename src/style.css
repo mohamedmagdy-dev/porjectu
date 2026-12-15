@@ -1,0 +1,45 @@
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+#scene {
+  display: block;
+  width: 100%;
+  height: 100vh;
+}
+
+.controls {
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 10px;
+  background: rgba(15, 23, 42, 0.8);
+  padding: 10px 16px;
+  border-radius: 12px;
+}
+
+.controls button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 8px;
+  background: #334155;
+  color: #ffffff;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.controls button:hover {
+  background: #475569;
+}
+
+#btn-reset {
+  background: #dc2626;
+}
+
+#btn-reset:hover {
+  background: #b91c1c;
+}
